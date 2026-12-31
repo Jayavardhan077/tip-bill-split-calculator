@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tip & Bill Split Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Tip & Bill Split</h1>
+
+    <div class="input-group">
+      <label for="bill">Bill Amount (₹)</label>
+      <input type="number" id="bill" placeholder="0.00" min="0" />
+    </div>
+
+    <div class="input-group">
+      <label>Select Tip %</label>
+      <div class="tip-buttons">
+        <button type="button" class="tip-btn" data-tip="5">5%</button>
+        <button type="button" class="tip-btn active" data-tip="10">10%</button>
+        <button type="button" class="tip-btn" data-tip="15">15%</button>
+        <button type="button" class="tip-btn" data-tip="20">20%</button>
+        <input type="number" id="custom-tip" placeholder="Custom %" min="0" />
+      </div>
+    </div>
+
+    <div class="input-group">
+      <label for="people">Number of People</label>
+      <input type="number" id="people" value="1" min="1" />
+    </div>
+
+    <section class="results">
+      <div class="result-row">
+        <span>Tip / Person</span>
+        <strong id="tip-per-person">₹0.00</strong>
+      </div>
+      <div class="result-row">
+        <span>Total / Person</span>
+        <strong id="total-per-person">₹0.00</strong>
+      </div>
+      <button type="button" id="reset-btn">Reset</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
